@@ -98,7 +98,5 @@ jobs:
     - name: Upload CodeQL database as artifact
       uses: actions/upload-artifact@v4
       with:
-        name: openssl-database
+        name: openssldb
         path: /home/runner/work/_temp/codeql_databases/
-      with:
-        category: "/language:${{matrix.language}}"
